@@ -1,0 +1,14 @@
+backups/
+reports/
+logs/
+inventory.yml
+hosts.json
+*.csv
+*.log
+*.bak
+*.key
+*.pem
+*.env
+__pycache__/
+*.pyc
+.DS_Store
