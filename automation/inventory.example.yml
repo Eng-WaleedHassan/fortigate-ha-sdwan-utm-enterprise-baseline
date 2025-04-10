@@ -1,0 +1,17 @@
+fortigates:
+  - name: HQ-FGT-01
+    host: 10.10.10.2
+    port: 8443
+    verify_ssl: false
+  - name: BR01-FGT-01
+    host: 10.11.10.2
+    port: 8443
+    verify_ssl: false
+
+cisco_devices:
+  - name: HQ-CORE-SW01
+    host: 10.10.10.11
+    device_type: cisco_ios
+  - name: HQ-WAN-RTR01
+    host: 10.10.10.12
+    device_type: cisco_xe
